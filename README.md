@@ -7,7 +7,7 @@ THIS IS A WORK IN PROGRESS. I need to fix some of the categorizations and add mo
 
 Come chat about AI Security benchmarks in the AI Hacking Discord [https://discord.com/channels/1422426099391922258/1422426100067471462/1469143844216897588](https://discord.gg/9AJnkNe6RE )
 
-**Total unique benchmarks: ~176 (166 core cybersecurity + 10 AI security adjacent)**
+**Catalog: 280 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
 
 
 ---
