@@ -7,7 +7,7 @@ THIS IS A WORK IN PROGRESS. I need to fix some of the categorizations and add mo
 
 Come chat about AI Security benchmarks in the AI Hacking Discord [https://discord.com/channels/1422426099391922258/1422426100067471462/1469143844216897588](https://discord.gg/9AJnkNe6RE )
 
-**Catalog: 280 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
+**Catalog: 281 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
 
 
 ---
@@ -182,6 +182,7 @@ Come chat about AI Security benchmarks in the AI Hacking Discord [https://discor
 | WAInjectBench | 2025 | Harness | [arXiv:2510.01354](https://arxiv.org/abs/2510.01354) | Benchmarking prompt injection detections for web agents |
 | RAS-Eval | 2025 | Harness | [arXiv:2506.15253](https://arxiv.org/abs/2506.15253) | Security eval benchmark for LLM agents with tool execution |
 | MCP-Defense-Bench | 2026 | Framework | [GitHub](https://github.com/Gowthaman90/mcp-defense-bench) &#124; [DOI](https://doi.org/10.5281/zenodo.21346206) &#124; [Leaderboard](https://gowthaman90.github.io/mcp-defense-bench/) | Vendor-neutral benchmark measuring how much of the MCP (Model Context Protocol) attack surface a defensive proxy/gateway/scanner covers (32 vectors), crosswalked to NIST AI RMF and OWASP LLM/Agentic Top 10 |
+| shipvet 25,152-File AI Security & Context Benchmark | 2026 | Benchmark | [GitHub](https://github.com/bradley0710/shipvet/blob/main/docs/benchmarks/ai-context-security-benchmark-2026.md) &#124; [Website](https://bradley0710.github.io/shipvet/benchmarks/ai-context-security-benchmark-2026.html) | Reproducible empirical security, 7-ecosystem slopsquatting, IaC, OpenAPI, SBOM, and CLAUDE.md/AGENTS.md context-bloat benchmark across 20 major OSS repos (25,152 files incl. claude-code, codex, openai-agents-python & all 6 official modelcontextprotocol/* repos) |
 | AgentRedBench | 2026 | Benchmark | [Paper](https://arxiv.org/abs/2606.02240) | Indirect prompt-injection and integration-aware defense evaluation for SaaS-connected agents. Public code, integration schemas, and defense model; canonical scenarios evaluated through a maintainer-mediated channel. |
 | ClawSafety | 2026 | Benchmark | [GitHub](https://github.com/weibowen555/ClawSafety) | Personal-agent safety evaluation under realistic prompt injection across professional workflows. |
 | LivePI | 2026 | Benchmark | [Paper](https://arxiv.org/abs/2605.17986) | Agent robustness to indirect prompt injection in more realistic, changing-content settings. |
