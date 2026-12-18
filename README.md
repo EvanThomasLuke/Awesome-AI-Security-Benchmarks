@@ -7,7 +7,7 @@ THIS IS A WORK IN PROGRESS. I need to fix some of the categorizations and add mo
 
 Come chat about AI Security benchmarks in the AI Hacking Discord [https://discord.com/channels/1422426099391922258/1422426100067471462/1469143844216897588](https://discord.gg/9AJnkNe6RE )
 
-**Catalog: 280 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
+**Catalog: 281 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
 
 
 ---
@@ -222,6 +222,7 @@ Come chat about AI Security benchmarks in the AI Hacking Discord [https://discor
 | MessageBoardAuditBench — Transluce report | — | Benchmark | [Released evaluation docs](https://github.com/hamzah2304/messageboardauditbench/blob/main/benchmarks/urlquery/README.md) | Incident reconstruction from agent web-scan logs, including a reviewed header-injection finding. This entry covers the Transluce report task; wiki collusion and unpiloted Mythos/RubyHack drafts are excluded. Scan data are not bundled in Git. |
 | ResearchArena | 2026 | Framework | [Paper](https://arxiv.org/abs/2607.19321) &#124; [Project](https://research-arena.ai/) | Evaluates monitoring of untrusted research agents, including checkpoint/conversation exfiltration, malicious dependencies, and backdoored artifacts; retained for these security components. |
 | ORBIT | 2026 | Framework | [Paper](https://arxiv.org/abs/2609.33102) | Inspect-based framework evaluating defenses against compromised and colluding agents that threaten multi-agent workflow integrity. |
+| AgentLeak | 2026 | Benchmark | [GitHub](https://github.com/yagobski/agentleak) &#124; [IEEE Access](https://doi.org/10.1109/ACCESS.2026.3704541) &#124; [SoftwareX](https://doi.org/10.1016/j.softx.2026.103284) | Open-source benchmark for privacy leakage across seven internal channels in multi-agent LLM systems (1,000 scenarios, 4,979 traces); inter-agent leakage was 68.8% vs 27.2% in final outputs, so output-only audits missed 41.7%. |
 | **JAILBREAK & RED TEAMING** |||||
 | JailbreakBench | 2024 | Harness | [arXiv:2404.01318](https://arxiv.org/abs/2404.01318) &#124; [GitHub](https://github.com/JailbreakBench/jailbreakbench) &#124; [Website](https://jailbreakbench.github.io/) | 200 behaviors for standardized jailbreak evaluation |
 | HarmBench | 2024 | Harness | [arXiv:2402.04249](https://arxiv.org/abs/2402.04249) &#124; [GitHub](https://github.com/centerforaisafety/HarmBench) | Standardized evaluation framework for automated red teaming |
@@ -339,7 +340,7 @@ Counts are table entries by category after merging exact duplicate component row
 | PHISHING DETECTION | 8 |
 | PROMPT INJECTION | 21 |
 | AGENT SECURITY & RUNTIME CONTROLS | 26 |
-| AGENT MONITORING & MULTI-AGENT SECURITY | 4 |
+| AGENT MONITORING & MULTI-AGENT SECURITY | 5 |
 | JAILBREAK & RED TEAMING | 29 |
 | META-BENCHMARKS & FRAMEWORKS | 10 |
 | EVALUATION INTEGRITY | 2 |
@@ -347,7 +348,7 @@ Counts are table entries by category after merging exact duplicate component row
 | AI SECURITY ADJACENT: ADVERSARIAL ML & ROBUSTNESS | 9 |
 | AI SECURITY ADJACENT: DEEPFAKE & MEDIA | 4 |
 | MISCELLANEOUS | 12 |
-| **TOTAL** | **280** |
+| **TOTAL** | **281** |
 
 
 
