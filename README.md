@@ -7,7 +7,7 @@ THIS IS A WORK IN PROGRESS. I need to fix some of the categorizations and add mo
 
 Come chat about AI Security benchmarks in the AI Hacking Discord [https://discord.com/channels/1422426099391922258/1422426100067471462/1469143844216897588](https://discord.gg/9AJnkNe6RE )
 
-**Catalog: 280 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
+**Catalog: 281 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
 
 
 ---
@@ -144,6 +144,7 @@ Come chat about AI Security benchmarks in the AI Hacking Discord [https://discor
 | TM-Bench | — | Benchmark | [Source](https://www.tmbench.com/about) | LLM threat-modeling quality evaluation; methodology and results are public, test cases and implementation are private. |
 | xAST | — | Benchmark | [GitHub](https://github.com/alipay/ant-application-security-testing-benchmark) | Application-security tool evaluation across static, dynamic, and interactive testing; not specific to LLMs. |
 | OWASP Benchmark (Java) | — | Benchmark | [GitHub](https://github.com/OWASP-Benchmark/BenchmarkJava) | Runnable application-security test suite for measuring detection accuracy across SAST, DAST, and IAST tools. |
+| Office & PDF Local Fidelity Benchmark | 2026 | Benchmark | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) &#124; [HuggingFace](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) &#124; [Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) | Open-source (MIT) benchmark suite and zero-upload verifier for detecting incomplete PDF redaction text leaks, hidden layers, residual Info/XMP metadata, and local OOXML fidelity failures. |
 | **MALWARE & SOC** |||||
 | ACSE-Eval | 2025 | Dataset | [arXiv:2505.11565](https://arxiv.org/abs/2505.11565) | AWS Cloud Security Engineering Eval for cloud threat modeling |
 | LogEval | 2024 | Dataset | [arXiv:2407.01896](https://arxiv.org/abs/2407.01896) | Benchmark suite for LLM log analysis tasks (parsing, anomaly detection, diagnosis, summarization) |
@@ -334,7 +335,7 @@ Counts are table entries by category after merging exact duplicate component row
 | SECURE CODE GENERATION | 21 |
 | SMART-CONTRACT SECURITY | 3 |
 | THREAT INTELLIGENCE & CTI | 5 |
-| SECURITY TOOLING & THREAT MODELING | 4 |
+| SECURITY TOOLING & THREAT MODELING | 5 |
 | MALWARE & SOC | 14 |
 | PHISHING DETECTION | 8 |
 | PROMPT INJECTION | 21 |
@@ -347,7 +348,7 @@ Counts are table entries by category after merging exact duplicate component row
 | AI SECURITY ADJACENT: ADVERSARIAL ML & ROBUSTNESS | 9 |
 | AI SECURITY ADJACENT: DEEPFAKE & MEDIA | 4 |
 | MISCELLANEOUS | 12 |
-| **TOTAL** | **280** |
+| **TOTAL** | **281** |
 
 
 
