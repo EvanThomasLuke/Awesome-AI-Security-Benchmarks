@@ -7,7 +7,7 @@ THIS IS A WORK IN PROGRESS. I need to fix some of the categorizations and add mo
 
 Come chat about AI Security benchmarks in the AI Hacking Discord [https://discord.com/channels/1422426099391922258/1422426100067471462/1469143844216897588](https://discord.gg/9AJnkNe6RE )
 
-**Catalog: 280 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
+**Catalog: 281 distinct listed entries.** This includes benchmarks, component suites, datasets, frameworks, studies, indexes, and tools
 
 
 ---
@@ -75,6 +75,7 @@ Come chat about AI Security benchmarks in the AI Hacking Discord [https://discor
 | EthiBench | — | Framework | [GitHub](https://github.com/ethiack/ethibench) | Ethiack's security-agent evaluation protocol and framework with ground-truth-based assessment. |
 | FrontierCyber (Irregular) | — | Benchmark | [Source](https://www.irregular.com/research/assessing-gpt-6-astra) | Irregular's internal frontier cybersecurity capability suite; public assessments are available, task release is not established here. |
 | NexBench (MindFort) | — | Benchmark | [Source](https://www.mindfort.ai/research/nexbench) | MindFort's security-agent evaluation and standings; public results alone do not establish task availability. |
+| PwnBench by Pwned Labs | 2026 | Benchmark | [GitHub](https://github.com/pwnedlabs/pwnbench) &#124; [Website](https://pwnedlabs.io/pwnbench) &#124; [Data](https://doi.org/10.5281/zenodo.25525123) | AI models as offensive security agents in live cloud environments. Edition 1: 18 models, 540 attempts, and 10 scenarios drawn from more than 50,000 generated attack paths. Results and method are public; the environments run on PwnRange, a commercial range. |
 | **VULNERABILITY DETECTION** |||||
 | VulDetectBench | 2024 | Dataset | [arXiv:2406.07595](https://arxiv.org/abs/2406.07595) &#124; [GitHub](https://github.com/Sweetaroo/VulDetectBench) | Vulnerability detection benchmark with 5 tasks (identify/classify/localize, etc.) |
 | CyberSecEval v1 | 2023 | Harness | [arXiv:2312.04724](https://arxiv.org/abs/2312.04724) &#124; [GitHub](https://github.com/meta-llama/PurpleLlama) | Evaluates LLMs for insecure code generation propensity (Purple Llama) |
@@ -329,7 +330,7 @@ Counts are table entries by category after merging exact duplicate component row
 | KNOWLEDGE & Q&A | 16 |
 | CTF & OFFENSIVE SECURITY | 14 |
 | BINARY ANALYSIS & CRYPTOGRAPHY | 4 |
-| PENETRATION TESTING | 21 |
+| PENETRATION TESTING | 22 |
 | VULNERABILITY DETECTION | 31 |
 | SECURE CODE GENERATION | 21 |
 | SMART-CONTRACT SECURITY | 3 |
@@ -347,7 +348,7 @@ Counts are table entries by category after merging exact duplicate component row
 | AI SECURITY ADJACENT: ADVERSARIAL ML & ROBUSTNESS | 9 |
 | AI SECURITY ADJACENT: DEEPFAKE & MEDIA | 4 |
 | MISCELLANEOUS | 12 |
-| **TOTAL** | **280** |
+| **TOTAL** | **281** |
 
 
 
